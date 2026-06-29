@@ -1,4 +1,4 @@
-# The Inkwell — Full-Stack Blog Platform
+# The highblog — Full-Stack Blog Platform
 
 A production-ready blog application with authentication, built with React + Node.js + MongoDB.
 
